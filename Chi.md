@@ -1,0 +1,1 @@
+cdkのorder-6 Chi path-cluster、CCC(CC)CCのパターンが抜けてる感
