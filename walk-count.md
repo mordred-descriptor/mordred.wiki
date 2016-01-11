@@ -1,11 +1,12 @@
 Molecular Walk Count(common)
 ==
-$$
-MWC_0 = N_{atoms}
-MWC_1 = \sum_i \sum_j A_{ij} / 2
-MWC_n = log(\sum_i \sum_j A^n_{ij} + 1)
+![MWC_0](http://mathurl.com/hsh4lnn.png) <!-- MWC_0 = N_{atoms} -->
+![MWC_1](http://mathurl.com/zhhrffo.png) <!-- MWC_1 = \frac{\sum_i \sum_j A_{ij}}{2} -->
+![MWC_n](http://mathurl.com/zyatm8d.png) <!-- MWC_n = \log(\sum_i \sum_j A^n_{ij} + 1) -->
 
-TMWC = \sum^10_{i = 0} MWC_i
+![TMWC](http://mathurl.com/zs69q59.png)
+TMWC = \sum^{10}_{i = 0} MWC_i
+
 $$
 
 Self-returning Molecular Walk Count
