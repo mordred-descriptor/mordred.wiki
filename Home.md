@@ -1,1 +1,1 @@
-Welcome to the mold wiki!
+Welcome to the mordred wiki!
